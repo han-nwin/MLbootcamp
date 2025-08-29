@@ -1,1 +1,2 @@
 conda create --prefix ./env pandas numpy matplotlib scikit-learn
+conda env create --prefix ./env -f environment.yaml
